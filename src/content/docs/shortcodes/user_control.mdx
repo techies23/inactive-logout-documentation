@@ -1,0 +1,83 @@
+---
+title: User Controls Shortcode
+description: Let users adjust their own idle timeout from the frontend.
+group: Pro Plugin
+order: 1
+showTableOfContents: true
+showFeedback: false
+showCopyPage: true
+showPager: true
+---
+
+<Alert variant="danger" title="Pro required" text="This shortcode requires Inactive Logout Pro with an active license. It also requires the free plugin at 3.7.0 or newer." />
+
+The `[ina_user_controls]` shortcode lets users customize their own inactive logout idle timeout from the frontend. User-based settings take precedence over role-based settings.
+
+## Syntax
+
+<CodeBlock language="text">
+
+```
+[ina_user_controls roles="role1,role2,..." fields="idle_timeout,popup_countdown"]
+```
+
+</CodeBlock>
+
+## Parameters
+
+| Parameter | Type | Required | Description |
+| :--- | :--- | :--- | :--- |
+| `roles` | string | No | A comma-separated list of user roles that can access the form. Only users with the specified roles will see the content. Leave it blank to show the form to all roles. |
+| `fields` | string | No | A comma-separated list of field names to display. If omitted, all available fields are shown. |
+
+## Example screenshot
+
+<Figure source="/src/assets/images/screenshots/user-control.png" alt="User Control Settings" caption="User Control Settings" />
+
+## Usage examples
+
+### Subscribers only
+
+<CodeBlock language="text">
+
+```
+[ina_user_controls roles="subscriber"]
+```
+
+</CodeBlock>
+
+### Subscribers and administrators
+
+<CodeBlock language="text">
+
+```
+[ina_user_controls roles="subscriber,administrator"]
+```
+
+</CodeBlock>
+
+### All user roles
+
+<CodeBlock language="text">
+
+```
+[ina_user_controls]
+```
+
+</CodeBlock>
+
+### All roles, idle timeout only
+
+<CodeBlock language="text">
+
+```
+[ina_user_controls fields="idle_timeout"]
+```
+
+</CodeBlock>
+
+## Important notes
+
+- Role names should be lowercase and match WordPress role slugs.
+- Field names should be lowercase and match the supported field names.
+- This shortcode is a Pro feature; it does nothing on a free-only installation.

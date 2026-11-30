@@ -1,0 +1,19 @@
+{
+  "links": [
+    {
+      "name": "Overview",
+      "path": "/"
+    },
+    {
+      "name": "GitHub",
+      "path": "https://github.com/techies23/inactive-logout-documentation"
+    }
+  ],
+  "socials": [
+    {
+      "icon": "social/github",
+      "link": "https://github.com/techies23/inactive-logout-documentation"
+    }
+  ],
+  "footerText": "Documentation for Inactive Logout and Inactive Logout Pro."
+}

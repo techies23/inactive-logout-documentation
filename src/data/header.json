@@ -1,0 +1,15 @@
+{
+  "logoSource": "/src/assets/images/logo/inactive-logout-light.svg",
+  "logoAlternateSource": "/src/assets/images/logo/inactive-logout-dark.svg",
+  "logoAlt": "Inactive Logout",
+  "showVersionNumber": false,
+  "themeToggle": true,
+  "search": true,
+  "searchPlaceholder": "Search documentation…",
+  "topbarLinks": [
+    {
+      "name": "GitHub",
+      "path": "https://github.com/techies23/inactive-logout-documentation"
+    }
+  ]
+}

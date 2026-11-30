@@ -1,0 +1,15 @@
+{
+  "repositoryUrl": "https://github.com/techies23/inactive-logout-documentation/tree/main",
+  "editPageLabel": "Edit this page",
+  "copyPage": {
+    "enabled": true,
+    "label": "Copy page"
+  },
+  "feedback": {
+    "enabled": false,
+    "prompt": "Was this page helpful?",
+    "action": "",
+    "inboxKey": "stratus-form",
+    "successMessage": "Thanks — that's logged against this page."
+  }
+}

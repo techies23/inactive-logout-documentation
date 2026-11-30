@@ -1,0 +1,13 @@
+{
+  "homeLabel": "Overview",
+  "navGroups": [
+    {
+      "name": "Free Plugin",
+      "collapsed": false
+    },
+    {
+      "name": "Pro Plugin",
+      "collapsed": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "themeSelector": true,
+  "defaultTheme": "light",
+  "theme": {
+    "accentLight": "#1d4ed8",
+    "accentDark": "#93c5fd",
+    "brandLight": "#0f172a",
+    "brandDark": "#f8fafc",
+    "radius": 10
+  }
+}

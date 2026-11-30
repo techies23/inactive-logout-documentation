@@ -1,0 +1,10 @@
+{
+  "siteName": "Inactive Logout",
+  "url": "https://docs.inactive-logout.com",
+  "description": "User documentation for the free Inactive Logout plugin and Inactive Logout Pro.",
+  "logoSource": "",
+  "faviconSource": "/favicon.svg",
+  "faviconIcoSource": "/favicon.ico",
+  "titleFormat": "{title} | Inactive Logout",
+  "twitterSite": ""
+}
